@@ -1,17 +1,17 @@
 {
-  "timestamp": "14/12 20h01",
+  "timestamp": "15/12 06h01",
   "posted": {
     "soir": "2026-12-14",
-    "matin": "2026-12-14"
+    "matin": "2026-12-15"
   },
   "eur": {
-    "bitcoin": 43457,
-    "ethereum": 1345.51,
-    "ripple": 0.713733,
-    "solana": 53.14,
-    "litecoin": 37.77,
-    "hedera-hashgraph": 0.04316553,
-    "ondo-finance": 0.196388,
-    "xdce-crowd-sale": 0.02301784
+    "bitcoin": 41641,
+    "ethereum": 1284.03,
+    "ripple": 0.690717,
+    "solana": 51.63,
+    "litecoin": 36.74,
+    "hedera-hashgraph": 0.04247225,
+    "ondo-finance": 0.187796,
+    "xdce-crowd-sale": 0.0226828
   }
 }
